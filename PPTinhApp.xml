@@ -1,0 +1,939 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<MATLABApp schemaVersion='1.0.0' release='R2026b.0' minRelease='R2026b'>
+    <UIFigure name='UIFigure'>
+        <AutoResizeChildren>'off'</AutoResizeChildren>
+        <Name>'Phương pháp tính - MATLAB'</Name>
+        <Position>[100 100 1100 660]</Position>
+        <Children>
+            <GridLayout name='MainGrid'>
+                <ColumnWidth>{'1x'}</ColumnWidth>
+                <Padding>[6 6 6 6]</Padding>
+                <RowHeight>{'1x'}</RowHeight>
+                <Children>
+                    <TabGroup name='TabGroup'>
+                        <Layout>
+                            <Column>1</Column>
+                            <Row>1</Row>
+                        </Layout>
+                        <Children>
+                            <Tab name='NhomTab'>
+                                <AutoResizeChildren>'off'</AutoResizeChildren>
+                                <Title>'Giới thiệu nhóm'</Title>
+                                <Children>
+                                    <GridLayout name='NhomGrid'>
+                                        <ColumnWidth>{'1x'}</ColumnWidth>
+                                        <RowHeight>{36, 80, '1x'}</RowHeight>
+                                        <Children>
+                                            <Label name='TieuDeNhomLabel'>
+                                                <FontSize>20</FontSize>
+                                                <FontWeight>'bold'</FontWeight>
+                                                <HorizontalAlignment>'center'</HorizontalAlignment>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Text>'GIỚI THIỆU NHÓM'</Text>
+                                            </Label>
+                                            <TextArea name='GioiThieuArea'>
+                                                <Editable>'off'</Editable>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>2</Row>
+                                                </Layout>
+                                            </TextArea>
+                                            <Table name='ThanhVienTable'>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>3</Row>
+                                                </Layout>
+                                            </Table>
+                                        </Children>
+                                    </GridLayout>
+                                </Children>
+                            </Tab>
+                            <Tab name='NghiemTab'>
+                                <AutoResizeChildren>'off'</AutoResizeChildren>
+                                <Title>'Nghiệm'</Title>
+                                <Children>
+                                    <GridLayout name='NghiemGrid'>
+                                        <ColumnWidth>{370, '1x'}</ColumnWidth>
+                                        <RowHeight>{'1x'}</RowHeight>
+                                        <Children>
+                                            <GridLayout name='NghiemKetQuaGrid'>
+                                                <ColumnWidth>{'1x'}</ColumnWidth>
+                                                <Layout>
+                                                    <Column>2</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Padding>[0 0 0 0]</Padding>
+                                                <RowHeight>{'3x', '2x'}</RowHeight>
+                                                <Children>
+                                                    <UIAxes name='DoThiNghiemAxes'>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>[1 2]</Row>
+                                                        </Layout>
+                                                        <Title>
+                                                            <String>'Đồ thị hàm số'</String>
+                                                        </Title>
+                                                        <XLabel>
+                                                            <String>'x'</String>
+                                                        </XLabel>
+                                                        <YLabel>
+                                                            <String>'y'</String>
+                                                        </YLabel>
+                                                    </UIAxes>
+                                                </Children>
+                                            </GridLayout>
+                                            <GridLayout name='NghiemForm'>
+                                                <ColumnWidth>{130, '1x'}</ColumnWidth>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Padding>[0 0 0 0]</Padding>
+                                                <RowHeight>{24, 24, 24, 24, 24, 24, 24, 24, 24, '1x'}</RowHeight>
+                                                <RowSpacing>8</RowSpacing>
+                                                <Children>
+                                                    <Label name='PhuongTrinhFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Text>'f(x) = 0'</Text>
+                                                    </Label>
+                                                    <EditField name='PhuongTrinhField' label='PhuongTrinhFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Value>'x^3 - x - 2'</Value>
+                                                    </EditField>
+                                                    <Label name='ACanFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Text>'Cận dưới a'</Text>
+                                                    </Label>
+                                                    <EditField name='ACanField' label='ACanFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Value>'1'</Value>
+                                                    </EditField>
+                                                    <Label name='BCanFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Text>'Cận trên b'</Text>
+                                                    </Label>
+                                                    <EditField name='BCanField' label='BCanFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Value>'2'</Value>
+                                                    </EditField>
+                                                    <Label name='SaiSoFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Text>'Sai số cho phép'</Text>
+                                                    </Label>
+                                                    <EditField name='SaiSoField' label='SaiSoFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Value>'1e-6'</Value>
+                                                    </EditField>
+                                                    <Label name='PPNghiemDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Text>'Phương pháp'</Text>
+                                                    </Label>
+                                                    <DropDown name='PPNghiemDropDown' label='PPNghiemDropDownLabel'>
+                                                        <Items>{'Chia đôi', 'Lặp đơn', 'Newton (tiếp tuyến)'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Value>'Chia đôi'</Value>
+                                                        <ValueChangedFcn>PPNghiemDropDownValueChanged</ValueChangedFcn>
+                                                    </DropDown>
+                                                    <Label name='PhiFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Text>'g(x) (PP lặp)'</Text>
+                                                    </Label>
+                                                    <EditField name='PhiField' label='PhiFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Placeholder>'Để trống: tự chọn'</Placeholder>
+                                                    </EditField>
+                                                    <Button name='VeDoThiButton'>
+                                                        <ButtonPushedFcn>VeDoThiButtonPushed</ButtonPushedFcn>
+                                                        <FontWeight>'bold'</FontWeight>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Text>'Vẽ đồ thị'</Text>
+                                                    </Button>
+                                                    <Button name='TimNghiemButton'>
+                                                        <ButtonPushedFcn>TimNghiemButtonPushed</ButtonPushedFcn>
+                                                        <FontWeight>'bold'</FontWeight>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Text>'Tìm nghiệm'</Text>
+                                                    </Button>
+                                                    <Label name='NghiemFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                        <Text>'Kết quả nghiệm'</Text>
+                                                    </Label>
+                                                    <EditField name='NghiemField' label='NghiemFieldLabel'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                    </EditField>
+                                                    <Label name='SoLanLapFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>9</Row>
+                                                        </Layout>
+                                                        <Text>'Số lần lặp'</Text>
+                                                    </Label>
+                                                    <EditField name='SoLanLapField' label='SoLanLapFieldLabel'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>9</Row>
+                                                        </Layout>
+                                                    </EditField>
+                                                    <TextArea name='GhiChuNghiemArea'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>10</Row>
+                                                        </Layout>
+                                                    </TextArea>
+                                                    <Table name='BangLapTable'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>10</Row>
+                                                        </Layout>
+                                                    </Table>
+                                                </Children>
+                                            </GridLayout>
+                                        </Children>
+                                    </GridLayout>
+                                </Children>
+                            </Tab>
+                            <Tab name='NoiSuyTab'>
+                                <AutoResizeChildren>'off'</AutoResizeChildren>
+                                <Title>'Nội suy'</Title>
+                                <Children>
+                                    <GridLayout name='NoiSuyGrid'>
+                                        <ColumnWidth>{370, '1x'}</ColumnWidth>
+                                        <RowHeight>{'1x'}</RowHeight>
+                                        <Children>
+                                            <UIAxes name='DoThiNoiSuyAxes'>
+                                                <Layout>
+                                                    <Column>2</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Title>
+                                                    <String>'Đa thức nội suy và dữ liệu thực'</String>
+                                                </Title>
+                                                <XLabel>
+                                                    <String>'x'</String>
+                                                </XLabel>
+                                                <YLabel>
+                                                    <String>'y'</String>
+                                                </YLabel>
+                                            </UIAxes>
+                                            <GridLayout name='NoiSuyForm'>
+                                                <ColumnWidth>{130, '1x'}</ColumnWidth>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Padding>[0 0 0 0]</Padding>
+                                                <RowHeight>{24, 24, 24, 24, 24, 24, 24, '1x'}</RowHeight>
+                                                <RowSpacing>8</RowSpacing>
+                                                <Children>
+                                                    <Label name='XNSFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu x'</Text>
+                                                    </Label>
+                                                    <EditField name='XNSField' label='XNSFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Value>'1 2 3 4'</Value>
+                                                    </EditField>
+                                                    <Label name='YNSFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu y'</Text>
+                                                    </Label>
+                                                    <EditField name='YNSField' label='YNSFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Value>'1 8 27 64'</Value>
+                                                    </EditField>
+                                                    <Label name='PPNoiSuyDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Text>'Phương pháp'</Text>
+                                                    </Label>
+                                                    <DropDown name='PPNoiSuyDropDown' label='PPNoiSuyDropDownLabel'>
+                                                        <Items>{'Newton', 'Lagrange'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Value>'Newton'</Value>
+                                                    </DropDown>
+                                                    <Label name='XTimFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Text>'x cần nội suy'</Text>
+                                                    </Label>
+                                                    <EditField name='XTimField' label='XTimFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Value>'2.5'</Value>
+                                                    </EditField>
+                                                    <Button name='NoiSuyButton'>
+                                                        <ButtonPushedFcn>NoiSuyButtonPushed</ButtonPushedFcn>
+                                                        <FontWeight>'bold'</FontWeight>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Text>'Nội suy'</Text>
+                                                    </Button>
+                                                    <Label name='KetQuaNSFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Text>'Kết quả nội suy'</Text>
+                                                    </Label>
+                                                    <EditField name='KetQuaNSField' label='KetQuaNSFieldLabel'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                    </EditField>
+                                                    <Label name='DaThucLabel'>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Text>'Đa thức nội suy:'</Text>
+                                                    </Label>
+                                                    <TextArea name='DaThucArea'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                    </TextArea>
+                                                </Children>
+                                            </GridLayout>
+                                        </Children>
+                                    </GridLayout>
+                                </Children>
+                            </Tab>
+                            <Tab name='HoiQuyTab'>
+                                <AutoResizeChildren>'off'</AutoResizeChildren>
+                                <Title>'Hồi quy'</Title>
+                                <Children>
+                                    <GridLayout name='HoiQuyGrid'>
+                                        <ColumnWidth>{370, '1x'}</ColumnWidth>
+                                        <RowHeight>{'1x'}</RowHeight>
+                                        <Children>
+                                            <UIAxes name='DoThiHoiQuyAxes'>
+                                                <Layout>
+                                                    <Column>2</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Title>
+                                                    <String>'Hàm hồi quy và dữ liệu thực'</String>
+                                                </Title>
+                                                <XLabel>
+                                                    <String>'x'</String>
+                                                </XLabel>
+                                                <YLabel>
+                                                    <String>'y'</String>
+                                                </YLabel>
+                                            </UIAxes>
+                                            <GridLayout name='HoiQuyForm'>
+                                                <ColumnWidth>{130, '1x'}</ColumnWidth>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Padding>[0 0 0 0]</Padding>
+                                                <RowHeight>{24, 24, 24, 24, 24, 24, 24, '1x'}</RowHeight>
+                                                <RowSpacing>8</RowSpacing>
+                                                <Children>
+                                                    <Label name='XHQFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu x'</Text>
+                                                    </Label>
+                                                    <EditField name='XHQField' label='XHQFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Value>'1 2 3 4 5'</Value>
+                                                    </EditField>
+                                                    <Label name='YHQFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu y'</Text>
+                                                    </Label>
+                                                    <EditField name='YHQField' label='YHQFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Value>'2.2 3.9 6.1 8 9.8'</Value>
+                                                    </EditField>
+                                                    <Label name='PPHoiQuyDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Text>'Phương pháp'</Text>
+                                                    </Label>
+                                                    <DropDown name='PPHoiQuyDropDown' label='PPHoiQuyDropDownLabel'>
+                                                        <Items>{'Tuyến tính', 'Lũy thừa', 'Hàm mũ', 'Mũ e', 'Logarit'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Value>'Tuyến tính'</Value>
+                                                    </DropDown>
+                                                    <Label name='XDuDoanFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Text>'x cần dự đoán'</Text>
+                                                    </Label>
+                                                    <EditField name='XDuDoanField' label='XDuDoanFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Value>'6'</Value>
+                                                    </EditField>
+                                                    <Button name='HoiQuyButton'>
+                                                        <ButtonPushedFcn>HoiQuyButtonPushed</ButtonPushedFcn>
+                                                        <FontWeight>'bold'</FontWeight>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Text>'Hồi quy'</Text>
+                                                    </Button>
+                                                    <Label name='KetQuaHQFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Text>'Kết quả dự đoán'</Text>
+                                                    </Label>
+                                                    <EditField name='KetQuaHQField' label='KetQuaHQFieldLabel'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                    </EditField>
+                                                    <Label name='PTHoiQuyLabel'>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Text>'Phương trình hồi quy:'</Text>
+                                                    </Label>
+                                                    <TextArea name='PTHoiQuyArea'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                    </TextArea>
+                                                </Children>
+                                            </GridLayout>
+                                        </Children>
+                                    </GridLayout>
+                                </Children>
+                            </Tab>
+                            <Tab name='DaoHamTab'>
+                                <AutoResizeChildren>'off'</AutoResizeChildren>
+                                <Title>'Đạo hàm'</Title>
+                                <Children>
+                                    <GridLayout name='DaoHamGrid'>
+                                        <ColumnWidth>{370, '1x'}</ColumnWidth>
+                                        <RowHeight>{'1x'}</RowHeight>
+                                        <Children>
+                                            <UIAxes name='DoThiDaoHamAxes'>
+                                                <Layout>
+                                                    <Column>2</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Title>
+                                                    <String>'Đồ thị và tiếp tuyến'</String>
+                                                </Title>
+                                                <XLabel>
+                                                    <String>'x'</String>
+                                                </XLabel>
+                                                <YLabel>
+                                                    <String>'y'</String>
+                                                </YLabel>
+                                            </UIAxes>
+                                            <GridLayout name='DaoHamForm'>
+                                                <ColumnWidth>{130, '1x'}</ColumnWidth>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Padding>[0 0 0 0]</Padding>
+                                                <RowHeight>{24, 24, 24, 24, 24, 24, 24, 24, 24, 24, '1x'}</RowHeight>
+                                                <RowSpacing>8</RowSpacing>
+                                                <Children>
+                                                    <Label name='NguonDHDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Text>'Tính từ'</Text>
+                                                    </Label>
+                                                    <DropDown name='NguonDHDropDown' label='NguonDHDropDownLabel'>
+                                                        <Items>{'Hàm số', 'Dữ liệu x, y'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Value>'Hàm số'</Value>
+                                                        <ValueChangedFcn>NguonDHDropDownValueChanged</ValueChangedFcn>
+                                                    </DropDown>
+                                                    <Label name='XDHFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu x'</Text>
+                                                    </Label>
+                                                    <EditField name='XDHField' label='XDHFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Value>'0 0.1 0.2 0.3 0.4'</Value>
+                                                    </EditField>
+                                                    <Label name='YDHFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu y'</Text>
+                                                    </Label>
+                                                    <EditField name='YDHField' label='YDHFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Value>'0 0.01 0.04 0.09 0.16'</Value>
+                                                    </EditField>
+                                                    <Label name='HamDHFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Text>'Hàm số f(x)'</Text>
+                                                    </Label>
+                                                    <EditField name='HamDHField' label='HamDHFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Value>'exp(x)'</Value>
+                                                    </EditField>
+                                                    <Label name='HFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Text>'Bước h'</Text>
+                                                    </Label>
+                                                    <EditField name='HField' label='HFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Value>'0.1'</Value>
+                                                    </EditField>
+                                                    <Label name='PPDaoHamDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Text>'Phương pháp'</Text>
+                                                    </Label>
+                                                    <DropDown name='PPDaoHamDropDown' label='PPDaoHamDropDownLabel'>
+                                                        <Items>{'Xấp xỉ tiến', 'Xấp xỉ lùi', 'Xấp xỉ trung tâm'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Value>'Xấp xỉ tiến'</Value>
+                                                        <ValueChangedFcn>PPDaoHamDropDownValueChanged</ValueChangedFcn>
+                                                    </DropDown>
+                                                    <Label name='BacDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Text>'Bậc sai số'</Text>
+                                                    </Label>
+                                                    <DropDown name='BacDropDown' label='BacDropDownLabel'>
+                                                        <Items>{'O(h)', 'O(h^2)'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Value>'O(h)'</Value>
+                                                    </DropDown>
+                                                    <Label name='X0FieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                        <Text>'Tính tại x ='</Text>
+                                                    </Label>
+                                                    <EditField name='X0Field' label='X0FieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                        <Value>'0.2'</Value>
+                                                    </EditField>
+                                                    <Button name='DaoHamButton'>
+                                                        <ButtonPushedFcn>DaoHamButtonPushed</ButtonPushedFcn>
+                                                        <FontWeight>'bold'</FontWeight>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>9</Row>
+                                                        </Layout>
+                                                        <Text>'Tính đạo hàm'</Text>
+                                                    </Button>
+                                                    <Label name='KetQuaDHFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>10</Row>
+                                                        </Layout>
+                                                        <Text>'Kết quả f''(x)'</Text>
+                                                    </Label>
+                                                    <EditField name='KetQuaDHField' label='KetQuaDHFieldLabel'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>10</Row>
+                                                        </Layout>
+                                                    </EditField>
+                                                    <TextArea name='ChiTietDHArea'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>11</Row>
+                                                        </Layout>
+                                                    </TextArea>
+                                                </Children>
+                                            </GridLayout>
+                                        </Children>
+                                    </GridLayout>
+                                </Children>
+                            </Tab>
+                            <Tab name='TichPhanTab'>
+                                <AutoResizeChildren>'off'</AutoResizeChildren>
+                                <Title>'Tích phân'</Title>
+                                <Children>
+                                    <GridLayout name='TichPhanGrid'>
+                                        <ColumnWidth>{370, '1x'}</ColumnWidth>
+                                        <RowHeight>{'1x'}</RowHeight>
+                                        <Children>
+                                            <UIAxes name='DoThiTichPhanAxes'>
+                                                <Layout>
+                                                    <Column>2</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Title>
+                                                    <String>'Miền tích phân'</String>
+                                                </Title>
+                                                <XLabel>
+                                                    <String>'x'</String>
+                                                </XLabel>
+                                                <YLabel>
+                                                    <String>'y'</String>
+                                                </YLabel>
+                                            </UIAxes>
+                                            <GridLayout name='TichPhanForm'>
+                                                <ColumnWidth>{130, '1x'}</ColumnWidth>
+                                                <Layout>
+                                                    <Column>1</Column>
+                                                    <Row>1</Row>
+                                                </Layout>
+                                                <Padding>[0 0 0 0]</Padding>
+                                                <RowHeight>{24, 24, 24, 24, 24, 24, 24, 24, 24, 24, '1x'}</RowHeight>
+                                                <RowSpacing>8</RowSpacing>
+                                                <Children>
+                                                    <Label name='NguonTPDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Text>'Tính từ'</Text>
+                                                    </Label>
+                                                    <DropDown name='NguonTPDropDown' label='NguonTPDropDownLabel'>
+                                                        <Items>{'Hàm số', 'Dữ liệu x, y'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>1</Row>
+                                                        </Layout>
+                                                        <Value>'Hàm số'</Value>
+                                                        <ValueChangedFcn>NguonTPDropDownValueChanged</ValueChangedFcn>
+                                                    </DropDown>
+                                                    <Label name='XTPFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu x'</Text>
+                                                    </Label>
+                                                    <EditField name='XTPField' label='XTPFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>2</Row>
+                                                        </Layout>
+                                                        <Value>'0 0.5 1 1.5 2 2.5 3'</Value>
+                                                    </EditField>
+                                                    <Label name='YTPFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Text>'Dữ liệu y'</Text>
+                                                    </Label>
+                                                    <EditField name='YTPField' label='YTPFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>3</Row>
+                                                        </Layout>
+                                                        <Value>'0 0.25 1 2.25 4 6.25 9'</Value>
+                                                    </EditField>
+                                                    <Label name='HamTPFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Text>'Hàm số f(x)'</Text>
+                                                    </Label>
+                                                    <EditField name='HamTPField' label='HamTPFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>4</Row>
+                                                        </Layout>
+                                                        <Value>'sin(x)'</Value>
+                                                    </EditField>
+                                                    <Label name='PPTichPhanDropDownLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Text>'Phương pháp'</Text>
+                                                    </Label>
+                                                    <DropDown name='PPTichPhanDropDown' label='PPTichPhanDropDownLabel'>
+                                                        <Items>{'Hình thang', 'Simpson 1/3', 'Simpson 3/8'}</Items>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>5</Row>
+                                                        </Layout>
+                                                        <Value>'Hình thang'</Value>
+                                                    </DropDown>
+                                                    <Label name='ATPFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Text>'Cận dưới a'</Text>
+                                                    </Label>
+                                                    <EditField name='ATPField' label='ATPFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>6</Row>
+                                                        </Layout>
+                                                        <Value>'0'</Value>
+                                                    </EditField>
+                                                    <Label name='BTPFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Text>'Cận trên b'</Text>
+                                                    </Label>
+                                                    <EditField name='BTPField' label='BTPFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>7</Row>
+                                                        </Layout>
+                                                        <Value>'pi'</Value>
+                                                    </EditField>
+                                                    <Label name='NFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                        <Text>'Số đoạn N'</Text>
+                                                    </Label>
+                                                    <EditField name='NField' label='NFieldLabel'>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>8</Row>
+                                                        </Layout>
+                                                        <Value>'6'</Value>
+                                                    </EditField>
+                                                    <Button name='TichPhanButton'>
+                                                        <ButtonPushedFcn>TichPhanButtonPushed</ButtonPushedFcn>
+                                                        <FontWeight>'bold'</FontWeight>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>9</Row>
+                                                        </Layout>
+                                                        <Text>'Tính tích phân'</Text>
+                                                    </Button>
+                                                    <Label name='KetQuaTPFieldLabel'>
+                                                        <HorizontalAlignment>'right'</HorizontalAlignment>
+                                                        <Layout>
+                                                            <Column>1</Column>
+                                                            <Row>10</Row>
+                                                        </Layout>
+                                                        <Text>'Kết quả'</Text>
+                                                    </Label>
+                                                    <EditField name='KetQuaTPField' label='KetQuaTPFieldLabel'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>2</Column>
+                                                            <Row>10</Row>
+                                                        </Layout>
+                                                    </EditField>
+                                                    <TextArea name='ChiTietTPArea'>
+                                                        <Editable>'off'</Editable>
+                                                        <Layout>
+                                                            <Column>[1 2]</Column>
+                                                            <Row>11</Row>
+                                                        </Layout>
+                                                    </TextArea>
+                                                </Children>
+                                            </GridLayout>
+                                        </Children>
+                                    </GridLayout>
+                                </Children>
+                            </Tab>
+                        </Children>
+                    </TabGroup>
+                </Children>
+            </GridLayout>
+        </Children>
+    </UIFigure>
+    <RunConfiguration>
+        <StartupFcn>startupFcn</StartupFcn>
+    </RunConfiguration>
+    <AppDetails>
+        <Name>Phuong phap tinh</Name>
+        <Version>1.0</Version>
+    </AppDetails>
+    <InternalData>
+        <AppId>866ee1d5-3a21-4555-9e1f-efcdb1c6c74d</AppId>
+    </InternalData>
+    <!-- Thumbnail is used by file previewers. To change how the thumbnail is captured or stored, use the App Details dialog box in App Designer. -->
+    <Thumbnail autoCapture='true'>data:image/jpg;base64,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</Thumbnail>
+</MATLABApp>
