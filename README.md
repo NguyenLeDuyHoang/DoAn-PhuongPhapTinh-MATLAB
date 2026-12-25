@@ -25,7 +25,7 @@
 
 
 ## 3. Cấu trúc mã nguồn
-```text
+~~~text
 DoAn-PhuongPhapTinh-MATLAB/
 ├── PPTinhApp.m, PPTinhApp.xml          # Giao diện chính App Designer
 ├── khoiTaoApp.m                        # Khởi tạo giá trị mặc định & thông tin nhóm
@@ -48,8 +48,36 @@ DoAn-PhuongPhapTinh-MATLAB/
 ├── kiemThu.m                           # Kịch bản kiểm thử tự động các phương pháp
 └── README.md                           # Tài liệu giới thiệu & hướng dẫn sử dụng
 
-## 4. Thành viên nhóm và phân công nhiệm vụ
-| STT | Họ và tên | MSSV | Nhiệm vụ |
+~~~
+
+---
+
+## 4. Hướng dẫn sử dụng
+
+1. Clone hoặc tải mã nguồn về máy:
+~~~bash
+git clone https://github.com/NguyenLeDuyHoang/DoAn-PhuongPhapTinh-MATLAB.git
+~~~
+2. Mở **MATLAB R2026b**, chọn thư mục dự án làm **Current Folder**.
+3. Chạy ứng dụng bằng lệnh sau trong **Command Window** (hoặc mở `PPTinhApp` trong App Designer rồi nhấn **Run**):
+~~~matlab
+PPTinhApp
+~~~
+4. Để chạy bộ kiểm thử tự động đối chiếu toàn bộ thuật toán với giá trị giải tích tham chiếu, gõ vào **Command Window**:
+~~~matlab
+kiemThu
+~~~
+
+---
+
+## 5. Danh sách thành viên thực hiện
+
+| STT | Họ và tên | MSSV | Nhiệm vụ chính |
+| :-: | :--- | :---: | :--- |
+| 1 | Nguyễn Lê Duy Hoàng | 24207013 | Giao diện, lập trình thuật toán số & quản lý GitHub |
+| 2 | Lư Minh Nhật | 24207056 | Cơ sở lý thuyết, lưu đồ thuật toán & hoàn thiện báo cáo |
+| 3 | Nguyễn Thanh Phong | 24207058 | Kiểm thử thuật toán, tổng hợp minh họa & biên soạn báo cáo |
+| 4 | Hồ Nguyễn Thành Phát | 24207079 | Giao diện MATLAB App Designer, lập trình & tích hợp mã nguồn |
 | :-: | :--- | :-: | :--- |
 | 1 | Hồ Nguyễn Thành Phát | 24207079 | Giao diện và Code |
 | 2 | Nguyễn Lê Duy Hoàng | 24207013 | Giao diện và Code |
