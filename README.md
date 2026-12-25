@@ -78,9 +78,5 @@ kiemThu
 | 2 | Lư Minh Nhật | 24207056 | Cơ sở lý thuyết, lưu đồ thuật toán & hoàn thiện báo cáo |
 | 3 | Nguyễn Thanh Phong | 24207058 | Kiểm thử thuật toán, tổng hợp minh họa & biên soạn báo cáo |
 | 4 | Hồ Nguyễn Thành Phát | 24207079 | Giao diện MATLAB App Designer, lập trình & tích hợp mã nguồn |
-| :-: | :--- | :-: | :--- |
-| 1 | Hồ Nguyễn Thành Phát | 24207079 | Giao diện và Code |
-| 2 | Nguyễn Lê Duy Hoàng | 24207013 | Giao diện và Code |
-| 3 | Lư Minh Nhật | 24207046 | Báo cáo |
-| 4 | Nguyễn Thanh Phong | 24207058 | Báo cáo |
+
 
