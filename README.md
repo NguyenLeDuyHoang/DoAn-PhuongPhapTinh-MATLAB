@@ -25,7 +25,7 @@
 
 
 ## 3. Cấu trúc mã nguồn
-
+```text
 DoAn-PhuongPhapTinh-MATLAB/
 ├── PPTinhApp.m, PPTinhApp.xml          # Giao diện chính App Designer
 ├── khoiTaoApp.m                        # Khởi tạo giá trị mặc định & thông tin nhóm
